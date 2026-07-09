@@ -1,0 +1,6 @@
+{
+  "name": "Panamá Gestión",
+  "description": "Plataforma oficial de trámites, guías y reclamos para negocios y ciudadanos de Panamá, con asistente virtual y sistema de gamificación.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
